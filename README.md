@@ -7,7 +7,7 @@
 </div>
 
 ## 🌐 Socials:
-[![Mail](https://img.shields.io/badge/Mail-%230078D4.svg?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDRoMjBhMiAyIDAgMCAxIDIgMnYxMmEyIDIgMCAwIDEtMiAySDJhMiAyIDAgMCAxLTItMlY2YTIgMiAwIDAgMSAyLTJ6bTAgMnYuNWwxMCA2LjI1TDIyIDYuNVY2SDJ6bTIwIDIuODYtMTAgNi4yNUwyIDguODZWMThoMjBWOC44NnoiLz48L3N2Zz4=&logoColor=white)](mailto:yasinciftci_32@outlook.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yasinciftcii/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/yasinciftci_/)
+[![Mail](https://img.shields.io/badge/Mail-%230078D4.svg?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0id2hpdGUiIGQ9Ik0yIDRoMjBhMiAyIDAgMCAxIDIgMnYxMmEyIDIgMCAwIDEtMiAySDJhMiAyIDAgMCAxLTItMlY2YTIgMiAwIDAgMSAyLTJ6bTAgMnYuNWwxMCA2LjI1TDIyIDYuNVY2SDJ6bTIwIDIuODYtMTAgNi4yNUwyIDguODZWMThoMjBWOC44NnoiLz48L3N2Zz4=&logoColor=white)](mailto:yasinciftci_32@outlook.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PGcgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI0LjUiIHI9IjIuMiIvPjxyZWN0IHg9IjMiIHk9IjguNSIgd2lkdGg9IjQiIGhlaWdodD0iMTIuNSIvPjxwYXRoIGQ9Ik05LjUgOC41aDMuOHYxLjhjLjYtMS4xIDItMi4xIDQuMS0yLjEgNCAwIDQuNiAyLjYgNC42IDZWMjFoLTR2LTZjMC0xLjUgMC0zLjQtMi4xLTMuNHMtMi40IDEuNi0yLjQgMy4zVjIxaC00eiIvPjwvZz48L3N2Zz4=&logoColor=white)](https://www.linkedin.com/in/yasinciftcii/) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/yasinciftci_/)
 
 ## 💻 Tech Stack:
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
@@ -38,6 +38,10 @@
 ![Networking](https://img.shields.io/badge/Networking-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
 
 ## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=yasinciftcii&theme=highcontrast&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=yasinciftcii&theme=highcontrast&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=yasinciftcii&theme=highcontrast&hide_border=true&layout=compact)
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=yasinciftcii&show_icons=true&hide_border=true&bg_color=000000&title_color=39FF14&icon_color=39FF14&ring_color=39FF14&text_color=FFFFFF" alt="GitHub Stats"/><br/>
+<img src="https://streak-stats.demolab.com/?user=yasinciftcii&hide_border=true&background=000000&ring=39FF14&fire=39FF14&currStreakNum=FFFFFF&currStreakLabel=39FF14&sideNums=FFFFFF&sideLabels=FFFFFF&dates=AAAAAA&stroke=333333" alt="GitHub Streak"/><br/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yasinciftcii&layout=compact&hide_border=true&bg_color=000000&title_color=39FF14&text_color=FFFFFF" alt="Top Languages"/>
+
+</div>
